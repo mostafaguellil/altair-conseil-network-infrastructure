@@ -9,7 +9,7 @@ An operational network infrastructure project for a single-floor consulting offi
 - `configure-vlans-and-firewall.md`: VLAN configuration, migration, security policies and firewall hardening.
 - `configure-switch-and-omada.md`: managed switch port profiles and wireless deployment requirements.
 - `verify-network.md`: Windows client testing and network acceptance criteria.
-- `images/`: topology and configuration screenshots (to be uploaded).
+- `images/`: topology and configuration screenshots.
 
 ## Quick start
 
